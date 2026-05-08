@@ -16,7 +16,7 @@ A custom-built game/controller bot developed using a joystick module and push bu
 
 ## Technologies Used
 - Arduino
-- C / C++ / Java (edit this)
+- Python
 - Embedded Systems
 - Serial Communication
 
@@ -27,6 +27,9 @@ A custom-built game/controller bot developed using a joystick module and push bu
 - 4 Push Buttons
 - Arduino Board
 - Connecting Wires
+- 2 same value Resistor
+- 1 Transistor 
+- 
 
 ---
 
