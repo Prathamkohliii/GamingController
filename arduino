@@ -3,11 +3,11 @@
 
 // UDP since its fast and ideal for gaming applications not extremely reliable but the next packet coming right after so doesn't matter much
 
-const char *SSID = "Pratham's S24 FE";   // WIFI NAME
-const char *PASS = "prathamk";           // WIFI PWD
+const char *SSID = "....";   // WIFI NAME
+const char *PASS = "....";           // WIFI PWD
 
 const uint16_t port = 5555;              // Port on receiving device
-const char *host = "172.26.219.72";      // IP of receiving machine (check with ipconfig)
+const char *host = "....";      // IP of receiving machine (check with ipconfig)
 
 WiFiUDP Udp;                             // initialise WiFiUDP class
 
